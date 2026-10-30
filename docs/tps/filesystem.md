@@ -185,7 +185,17 @@ Implementaremos `fisopfs`, un _filesystem_ de tipo FUSE definido por el usuario.
     - Incluir y mantener fecha de último acceso y última modificación
     - Asumir que todos los archivos son creados por el usuario y grupo actual (ver `getuid(2)` y `getgid(2)`)
 - La creación/lectura/escritura de archivos debe soportar contenido **binario**.
-- La creación de directorios **debe** soportar al menos **un nivel** de recursión, es decir, directorio raíz y sub-directorio.
+- La creación de directorios **debe** soportar múltiples niveles de recursión (al menos **dos**).
+  - el contador de _links_ **debe** ser actualizado acordemente (ver: `Links` en `stat`)
+
+  ```
+  /
+  |_ file_1
+  |_ dir_1
+     |_ file_2
+     |_ dir_2
+        |_ file_3
+  ```
 </div>
 
 Para cada una de las funcionalidades pedidas, se espera que la misma se pueda corroborar montando el sistema de archivos e interactuando con el mismo a través de una terminal `bash`, de la misma forma que se haría con cualquier otro _filesystem_.
@@ -302,6 +312,8 @@ Como parte de la implementación de `fisopfs` también será necesario **incorpo
 Cada funcionalidad implementada debe incluir una prueba asociada. Las salidas de las pruebas deben incluirse como una sección en el informe.
 
 Es altamente recomendable pensar y escribir las pruebas incluso antes de arrancar con la implementación, para tener una guía del comportamiento del sistema.
+
+Dichas pruebas deben poder ejecutarse completas mediante un comando provisto por el grupo.
 
 
 ## Desafíos
