@@ -358,7 +358,7 @@ Se presentan los siguientes capítulos como referencia:
 [ostep-cap39]: https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf
 [ostep-cap40]: https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf
 [fuse-wiki]: https://en.wikipedia.org/wiki/Filesystem_in_Userspace
-[fuse-linux]: https://www.kernel.org/doc/html/latest/filesystems/fuse.html
+[fuse-linux]: https://www.kernel.org/doc/html/latest/filesystems/fuse/index.html
 [libfuse]: https://github.com/libfuse/libfuse
 [cs135-fuse]: https://www.cs.hmc.edu/~geoff/classes/hmc.cs135.201109/homework/fuse/fuse_doc.html
 
