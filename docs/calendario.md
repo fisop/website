@@ -24,7 +24,7 @@ En el caso de estas últimas, se notificará por **discord/correo**.
 | 12     | 03/11/2026  04/11/2026 | Máquinas virtuales           | 06/11/2026 | Continuar TP3                                  |                                    |
 | 13     | 10/11/2026  11/11/2026 | _TBD_ [^tbd]                 | 13/11/2026 | Continuar TP3                                  |                                    |
 | 14     | 17/11/2026  18/11/2026 | Revisión parcial             | 20/11/2026 | Continuar TP3 **Parcialito TP3** [^parcialito] | Entrega **TP3** [^fs]              |
-| 15     | 24/11/2026  25/11/2026 | **Recuperatorio** [^recu]    | 27/11/2026 | _TBD_  [^tbd]                                  |                                    |
+| 15     | 24/11/2026  25/11/2026 | _TBD_ [^tbd]                 | 27/11/2026 | **Recuperatorio** [^recu]                      |                                    |
 | 16     | 01/12/2026  02/12/2026 | _TBD_ [^tbd]                 | 04/12/2026 | _TBD_  [^tbd]                                  |                                    |
 
 
