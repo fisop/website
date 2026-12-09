@@ -332,9 +332,6 @@ Más allá de los requisitos obligatorios, los grupos podrán optar por implemen
   * Debe implementarse la operación `link`
   * Deben incluirse pruebas utilizado `ln`
   * Notar que ahora el borrado _real_ de un archivo solo debe ocurrir si no quedan más _hard links_ asociados al mismo.
-* Soporte para múltiples directorios anidados
-  * Más de dos niveles de directorios
-  * Se debe implementar una cota máxima a los niveles de directorios y a la longitud del _path_
 * Agregar validaciones de permisos
   * Comprobar si el usuario que accede tiene permisos para leer el archivo/directorio
   * Implementar las operaciones `chown` y `chmod` para modificar permisos y _ownership_ de un archivo/directorio
